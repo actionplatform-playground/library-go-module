@@ -1,0 +1,18 @@
+[project]
+name = "library-go-module"
+type = "library"
+stack = "go"
+template = "module"
+ci = "github"
+language = "go"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-go-module"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
